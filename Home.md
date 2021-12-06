@@ -20,24 +20,16 @@ Github link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP13-tdctkz](htt
 
 * Then I created instances for the database and used the Where clause to select the record to be deleted or updated and after performing the operation on the record an appropriate message is displayed on the screen.
 ### [Source code](https://github.com/tdctkz/Mobile_ICP12/tree/main/sources/SQLite)
-### [Output](https://github.com/tdctkz/Mobile_ICP12/tree/main/documents)
-![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output1.png)
-![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output2.png)
-![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output3.png)
-![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output4.png)
-![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output5.png)
-
-### Firebase
-* Firebase is a service designed for real time collaborative applications. In this ICP I were asked to add either 'logout' or 'delete' feature to the application.
-
-* I added Logout Feature to the application.
-
-* In the HomeActivity.java file I added the functionality for Logout button. When I click on the logout button I will get redirected from home page to sign in page.
-### [Source code](https://github.com/tdctkz/Mobile_ICP12/tree/main/sources/Firebase)
-
-### [Output](https://github.com/tdctkz/Mobile_ICP12/tree/main/documents)
-![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output6.png)
-![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output7.png)
-![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output8.png)
-![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output9.png)
+### [Output](https://github.com/tdctkz/Mobile_ICP13/tree/main/documents)
+![](https://github.com/tdctkz/Mobile_ICP13/blob/main/documents/output1.png)
+![](https://github.com/tdctkz/Mobile_ICP13/blob/main/documents/output2.png)
+![](https://github.com/tdctkz/Mobile_ICP13/blob/main/documents/output3.png)
+![](https://github.com/tdctkz/Mobile_ICP13/blob/main/documents/output4.png)
+![](https://github.com/tdctkz/Mobile_ICP13/blob/main/documents/output5.png)
+![](https://github.com/tdctkz/Mobile_ICP13/blob/main/documents/output6.png)
+![](https://github.com/tdctkz/Mobile_ICP13/blob/main/documents/output7.png)
+![](https://github.com/tdctkz/Mobile_ICP13/blob/main/documents/output8.png)
+![](https://github.com/tdctkz/Mobile_ICP13/blob/main/documents/output9.png)
+![](https://github.com/tdctkz/Mobile_ICP13/blob/main/documents/output10.png)
+![](https://github.com/tdctkz/Mobile_ICP13/blob/main/documents/output11.png)
 
