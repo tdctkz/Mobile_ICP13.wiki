@@ -4,6 +4,10 @@ Speech to Text and Text to Speech
 ***
 Github link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP13-tdctkz](https://github.com/UMKC-APL-WebMobileProgramming/ICP13-tdctkz)
 ***
+* The below is the source code for the application where I used the [MainActivity.java](https://github.com/tdctkz/Mobile_ICP13/blob/main/sources/SpeechToText/app/src/main/java/com/vijaya/speechtotext/MainActivity.java) source code of speech to text use case and made the required changes to complete the application.
+ It contains all the the functionalities.
+
+*  The onInIt() function displays "hello", whenever the app is loaded, whereas the start voice input displays the google Speech-to-text prompt and starts recognizing the voice, and the last function response() is to display the text on the screen.
 
 ### [Source code](https://github.com/tdctkz/Mobile_ICP13/tree/main/sources/SpeechToText)
 ### [Output](https://github.com/tdctkz/Mobile_ICP13/tree/main/documents)
