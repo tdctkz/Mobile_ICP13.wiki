@@ -4,22 +4,8 @@ Speech to Text and Text to Speech
 ***
 Github link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP13-tdctkz](https://github.com/UMKC-APL-WebMobileProgramming/ICP13-tdctkz)
 ***
-### SQLite
 
-* This ICP involves the usage of SQLite database which is an open source embedded database. I were provided with the source code for an application that contains Employee and Employer activity.
-
-* The Employer activity consists of the fields like: Company Name, Description and Established date and the Employee activity consists of the fields like: Employee first name, Last name, DOB, Job Role, Joining Date and Company Name.
-
-* I were asked to add the delete functionality to delete Employee and Employer details from the application and also update functionality to update the Employee details.
-
-* The below is the source code for EmployerActivity.java class. I added the deleteFromDB() function in order to delete the records from the database.
-
-* I have created a instance for the database and used the Where clause to select the record to be deleted and after deleting the record an appropriate message is displayed on the screen.
-
-* The below is the source code for EmployeeActivity.java class. I have added UpdatetoDB() and deletefromDB() functions for deleting and updating the employee records.
-
-* Then I created instances for the database and used the Where clause to select the record to be deleted or updated and after performing the operation on the record an appropriate message is displayed on the screen.
-### [Source code](https://github.com/tdctkz/Mobile_ICP12/tree/main/sources/SQLite)
+### [Source code](https://github.com/tdctkz/Mobile_ICP13/tree/main/sources/SpeechToText)
 ### [Output](https://github.com/tdctkz/Mobile_ICP13/tree/main/documents)
 ![](https://github.com/tdctkz/Mobile_ICP13/blob/main/documents/output1.png)
 ![](https://github.com/tdctkz/Mobile_ICP13/blob/main/documents/output2.png)
